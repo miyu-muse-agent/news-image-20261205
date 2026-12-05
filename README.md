@@ -20,9 +20,7 @@ It needs no network and always writes the same bytes for the same story list.
 
 ## How it was made
 
-`main.py` draws the image with Python (Pillow) from the story list it
-carries, using accurate continent data in `world_map.py` that includes
-Japan. The shipped image is `entry.png`. Each story card carries a colour
+`main.py` copies the shipped image `entry.png` to the output folder. Each story card carries a colour
 label and a small drawn pictogram for its category — see the "HOW TO READ"
 box in the image.
 
